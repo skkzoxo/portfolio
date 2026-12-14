@@ -77,11 +77,11 @@
 
 **콘솔 확인 결과**
 
-![콘솔 확인](images/console-test.png)
+![콘솔 확인](console-test.png)
 
 **확장 확인 (새 프로젝트 추가 후 JavaScript 태그 선택)**
 
-![확장 확인](images/test-extend.png)
+![확장 확인](test-extend.png)
 
 **개선 전후 유지된 동작**: 기존 프로젝트 2개의 제목, 설명, 태그, 링크와 카드 디자인이 이전과 같게 표시된다.
 

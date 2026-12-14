@@ -2,7 +2,7 @@
 
 웹프로그래밍 과제 · 고은세 (202501707)
 
-- **실행 페이지**: https://skkzoxo.github.io/portfolio-oop/
+- **실행 페이지**: https://skkzoxo.github.io/portfolio/
 - **개선 전 코드 (첫 커밋)**: [원본 코드 보기](https://github.com/skkzoxo/portfolio/commit/dbfcdd1fba60eaa143b42ce438d367dd8eb313f9)
 - **구현 방식**: JavaScript로 페이지 동작 개선 (GitHub Pages에서 실행)
 

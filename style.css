@@ -1,0 +1,401 @@
+/* ==========================================================================
+   1. Universal & Base Styles (Inheritance, Color, Fonts, Units)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px; /* 고정 nav에 섹션 제목이 가려지지 않게 */
+}
+
+body {
+    font-family: 'Segoe UI', 'Malgun Gothic', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f4f6f9;
+
+}
+
+/* ==========================================================================
+   2. Header & Sticky Navigation (Positioning, Hover, Transitions)
+   ========================================================================== */
+header {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 4rem 1rem 1rem 1rem; /* 고정 nav 높이만큼 여백 */
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0f172a;
+    padding: 0.75rem;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    text-decoration: none;
+    color: #e2e8f0;
+    margin: 0 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* ==========================================================================
+   3. Container & Card Box Model (Width, Padding, Borders, Box-Shadow)
+   ========================================================================== */
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    margin-bottom: 2rem;
+}
+
+.card h2 {
+    color: #0f172a;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   4. About Me & Video (Float/Clear, Sizing, Overflow, Borders)
+   ========================================================================== */
+.bio-content {
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.profile-img {
+    float: left;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin-right: 1.5rem;
+    border: 3px solid #38bdf8;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 6px rgba(56, 189, 248, 0.25);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ==========================================================================
+   5. Lists Section
+   ========================================================================== */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.skills-grid > div {
+    flex: 1;
+    min-width: 200px;
+}
+
+.skills-grid h3 {
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.skills-grid ul, .skills-grid ol {
+    padding-left: 1.25rem;
+}
+
+.skills-grid dl dt {
+    font-weight: bold;
+    color: #0284c7;
+    margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   6. Table Styling (Borders, Backgrounds, Pseudo-selectors)
+   ========================================================================== */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.styled-table th, .styled-table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.styled-table th {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+.styled-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ==========================================================================
+   7. Form Controls & Buttons
+   ========================================================================== */
+.styled-form fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.styled-form legend {
+    padding: 0 0.5rem;
+    font-weight: bold;
+    color: #0284c7;
+}
+
+.styled-form label, .form-subtitle {
+    display: block;
+    margin-top: 0.75rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.styled-form input[type="text"],
+.styled-form input[type="email"],
+.styled-form input[type="date"],
+.styled-form input[type="time"],
+.styled-form select,
+.styled-form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.styled-form input:focus,
+.styled-form select:focus,
+.styled-form textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.radio-group {
+    margin-bottom: 0.5rem;
+}
+
+.radio-group label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 1rem;
+}
+
+.form-buttons {
+    margin-top: 1rem;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+.btn-primary {
+    background-color: #0284c7;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0369a1;
+}
+
+.btn-secondary {
+    background-color: #94a3b8;
+    color: white;
+    margin-left: 0.5rem;
+}
+
+.btn-secondary:hover {
+    background-color: #64748b;
+}
+
+/* ==========================================================================
+   8. Footer & Utility Links
+   ========================================================================== */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+footer h2 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.contact-list {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.contact-list a, .external-link, .top-link {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-list a:hover, .external-link:hover, .top-link:hover {
+    text-decoration: underline;
+}
+
+/* 9. Portfolio additions */
+.header-links a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+.header-links a:hover { text-decoration: underline; }
+
+.about-list { padding-left: 1.25rem; }
+.about-list li { margin-bottom: 0.35rem; }
+
+.stack-title { margin-bottom: 0.5rem; color: #1e293b; }
+.tech-stack { max-width: 100%; margin-bottom: 1.5rem; }
+
+.project {
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #38bdf8;
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+    transition: box-shadow 0.3s ease;
+}
+.project:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); }
+.project h3 { color: #0f172a; margin-bottom: 0.4rem; }
+.project .badge { display: block; margin-bottom: 0.5rem; }
+.project-meta { color: #64748b; font-size: 0.9rem; }
+.project-desc { font-weight: 600; color: #0284c7; margin-bottom: 0.5rem; }
+.project ul { padding-left: 1.25rem; margin-bottom: 0.5rem; }
+
+.tags { margin: 0.5rem 0; }
+.tags span {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    margin-right: 0.4rem;
+}
+.more-link { text-align: right; }
+.skill-levels { margin-bottom: 1.5rem; }
+
+.skill-level {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.skill-level img { max-width: 100%; height: 40px; }
+
+.level-label {
+    flex-shrink: 0;
+    width: 80px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.25rem 0;
+    border-radius: 999px;
+}
+
+.level-main     { background-color: #0284c7; color: #ffffff; }
+.level-used     { background-color: #e0f2fe; color: #0369a1; }
+.level-learning { background-color: #f1f5f9; color: #64748b; border: 1px dashed #94a3b8; }
+
+.profile-img { cursor: zoom-in; }
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.85);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+}
+
+.lightbox.open {
+    display: flex;
+    animation: fadeIn 0.25s ease;
+}
+
+.lightbox img {
+    max-width: 80vw;
+    max-height: 80vh;
+    border-radius: 12px;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}

@@ -399,3 +399,41 @@ footer h2 {
     from { opacity: 0; }
     to   { opacity: 1; }
 }
+
+#project-search {
+    padding: 0.5rem;
+    width: 60%;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+#tag-buttons {
+    margin: 1rem 0;
+}
+
+.tag-btn {
+    border: 1px solid #38bdf8;
+    background-color: white;
+    color: #0369a1;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    margin: 0 0.3rem 0.3rem 0;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.tag-btn:hover {
+    background-color: #e0f2fe;
+}
+
+.tag-btn.active {
+    background-color: #0284c7;
+    color: white;
+}
+
+.empty-message {
+    text-align: center;
+    color: #64748b;
+    padding: 2rem;
+}

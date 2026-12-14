@@ -113,28 +113,10 @@
     <!-- Projects Section -->
         <section id="projects" class="card">
             <h2>Featured Projects</h2>
-                <article class="project">
-                    <h3>EcoBridge-6PPDQ</h3>
-                    <img class="badge" src="https://img.shields.io/badge/%F0%9F%8F%86_HUFStudy-%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81_%EC%88%98%EC%83%81%EC%9E%91-FFB300?style=for-the-badge" alt="HUFStudy 최우수상 수상작">
-                    <p class="project-desc">공공 데이터 기반 타이어 유래 독성물질(6PPD-Q) 하천 유입 위험 조기경보 시스템</p>
-                    <ul>
-                        <li>강수량, 교통량, 불투수면 데이터를 결합해 도로별 6PPD-Q 유출 위험도를 산출</li>
-                        <li>위험 등급이 오르면 AI 에이전트가 공문 초안을 작성하고 담당 공무원에게 SMS로 알림</li>
-                        <li>한강 지류 5곳, 도로 15개 구간을 대상으로 파일럿 운영</li>
-                    </ul>
-                    <p class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span></p>
-                    <a href="https://github.com/Jongwon-J/Python-R-6PPD-Q-" target="_blank" class="external-link">Repository →</a>
-                </article>
-
-                <article class="project">
-                    <h3>Onestop 대실 시스템 2.0</h3>
-                    <p class="project-meta">2026-1학기 오픈소스SW 팀 프로젝트 · 4인 · 2026.03 ~ 2026.06</p>
-                    <p class="project-desc">한국외국어대학교 글로벌캠퍼스 시설 대실 웹 서비스</p>
-                    <p>강의실, 스터디룸, 행사시설을 온라인으로 조회하고 예약하는 웹 서비스입니다. 관리자 페이지에서 전체 예약 현황, 공지사항, 대여불가 강의실을 관리할 수 있습니다.</p>
-                    <p class="tags"><span>React</span><span>Express</span><span>SQLite</span></p>
-                </article>
-
-                <p class="more-link"><a href="https://github.com/skkzoxo" target="_blank" class="external-link">More on GitHub →</a></p>
+            <input type="search" id="project-search" placeholder="프로젝트 검색">
+            <button type="button" id="reset-button" class="btn btn-secondary">초기화</button>
+            <div id="tag-buttons"></div>
+            <div id="project-list"></div>
         </section>
    
     
@@ -208,6 +190,6 @@
             e.target.reset();
         });
 </script>
-
+    <script src="projects.js"></script>
 </body>
 </html>

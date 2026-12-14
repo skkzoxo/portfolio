@@ -126,7 +126,7 @@ class ProjectView {
 const projectData = [
     {
         title: 'EcoBridge-6PPDQ',
-        start: '2025-09', end: '2025-12',   // ← 실제 기간으로 수정
+        start: '2026-06', end: '2026-09',
         tags: ['Python', 'FastAPI', 'PostgreSQL'],
         description: '공공 데이터 기반 타이어 유래 독성물질(6PPD-Q) 하천 유입 위험 조기경보 시스템',
         link: 'https://github.com/Jongwon-J/Python-R-6PPD-Q-',
@@ -136,7 +136,15 @@ const projectData = [
         start: '2026-03', end: '2026-06',
         tags: ['React', 'Express', 'SQLite'],
         description: '한국외국어대학교 글로벌캠퍼스 시설 대실 웹 서비스',
-        link: '',                            // ← 레포 주소 넣기
+        link: 'github.com/contrailgo/Onestop1',
+    },
+
+    {
+        title: 'Personal Portfolio Website',
+        start: '2026-09', end: '',
+        tags: ['HTML', 'CSS', 'JavaScript'],
+        description: 'GitHub Pages로 배포한 개인 포트폴리오 (객체지향 JS로 프로젝트 목록 관리)',
+        link: 'https://github.com/skkzoxo/portfolio-oop',
     },
 ];
 

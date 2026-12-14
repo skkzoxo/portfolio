@@ -75,6 +75,16 @@
 | 잘못된 기간 | `new Project('X', '2026-06', '2026-03', ['A'], '', '')` | 생성 거부 | ✅ "종료일이 시작일보다 빠릅니다." |
 | 확장 | `projectData`에 새 프로젝트 1개 추가 | 카드와 새 태그 버튼이 자동 생성, 기존 필터도 정상 | ✅ HTML·CSS·JavaScript 버튼 생성, React 필터 정상 |
 
+**화면 확인 결과**
+
+| React 태그 선택 | "FastAPI" 검색 |
+|---|---|
+| ![React](test-react.png) | ![검색](test-search.png) |
+
+| 검색 결과 없음 ("zzz") | 초기화 후 전체 목록 |
+|---|---|
+| ![결과 없음](test-empty.png) | ![초기화](test-reset.png) |
+
 **콘솔 확인 결과**
 
 ![콘솔 확인](console-test.png)

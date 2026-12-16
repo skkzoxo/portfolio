@@ -136,7 +136,7 @@ const projectData = [
         start: '2026-03', end: '2026-06',
         tags: ['React', 'Express', 'SQLite'],
         description: '한국외국어대학교 글로벌캠퍼스 시설 대실 웹 서비스',
-        link: 'github.com/contrailgo/Onestop1',
+        link: 'https://github.com/contrailgo/Onestop1',
     },
 
     {
@@ -144,7 +144,7 @@ const projectData = [
         start: '2026-09', end: '',
         tags: ['HTML', 'CSS', 'JavaScript'],
         description: 'GitHub Pages로 배포한 개인 포트폴리오 (객체지향 JS로 프로젝트 목록 관리)',
-        link: 'https://github.com/skkzoxo/portfolio-oop',
+        link: 'https://github.com/skkzoxo/portfolio',
     },
 ];
 
